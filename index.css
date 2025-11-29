@@ -1,0 +1,96 @@
+* {
+    text-decoration: none;
+    padding: 0;
+    margin: 0;
+}
+
+@media  screen and (orientation: portrait){
+    .oldal {
+        display: flex;
+        flex-direction: column !important;
+    }
+}
+
+nav {
+    display: flex;
+    flex-direction: column;
+    width: 15vw;
+    padding-inline: 1vw;
+    a {
+        background-color: #008DE8;
+        padding: auto;
+        padding-block: 1vh;
+        border-radius: 10px;
+        text-align: center;
+        margin-block: 0.25vh;
+    }
+}
+
+.oldal {
+    display: flex;
+    flex-direction: row;
+    background-color: white;
+    max-width: 60vw;
+    justify-self: center;
+    
+}
+
+.kepek {
+    display: grid;
+    grid-template-columns: auto auto;
+    padding-right: 15px;
+    padding-bottom: 15px;
+    img {
+        width: 10vw;
+        height: 15vh;
+        margin: 10px;
+        margin-bottom: 2vh;
+        border: 1px solid grey;
+        padding: 10px;
+        padding-bottom: 50px;
+        box-shadow: 10px 5px 10px 0px grey;
+        background-color: white;
+    }
+    img:nth-child(1), img:nth-child(2), img:nth-child(7), img:nth-child(8){
+        transform: rotate(-15deg);
+    }
+    img:nth-child(3), img:nth-child(4), img:nth-child(9), img:nth-child(10){
+        transform: rotate(15deg);
+    }
+}
+
+.szoveg {
+    width: 25vw;
+    color: black;
+    background-color: white;
+    text-align: justify;
+}
+
+body {
+    background-image: url(kepek/hatter.jpg);
+    justify-content: center;
+}
+
+header {
+    background-image: url(kepek/fejlec.jpg);
+    height: 20vh;
+    max-width: 60vw;
+    color: white;
+    justify-self: center;
+    h1 {
+        padding-top: 8vh;
+        text-shadow: 2px 1px black;
+    }
+}
+
+footer, .oldal, header {
+    width: 100%;
+    justify-content: center;
+    text-align: center;
+}
+
+footer {
+    background-color: #008DE8;
+    max-width: 60vw;
+    justify-self: center;
+}
